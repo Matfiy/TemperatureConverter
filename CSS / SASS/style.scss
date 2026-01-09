@@ -1,0 +1,81 @@
+/* Fonts */
+.raleway-newfont {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+/* Body Styles */
+body {
+
+    display: flex;
+    background-color: black;
+    color: white;
+    height: 100vh;
+    font-family: "Raleway", sans-serif;
+
+}
+
+/* format the container itself */
+.container {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: blue;
+    height: 300px;
+    width: 500px;
+    margin: auto;
+    border-radius: 30px;
+    box-shadow: 0 0 20px white;
+    
+
+}
+
+.bottom-area {
+
+    display: grid;
+    align-items: center;
+    gap: 15px;
+    grid-template-columns: 1fr auto;
+
+}
+
+.bottom-area label {
+
+    text-align: left;
+    margin: 0;
+
+}
+
+.bottom-area input {
+
+    margin: 0;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+
+}
+
+.input-boxes {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+/* inputs boxes and labels */
+label {
+
+    margin-bottom: 8px;
+
+}
+
+input {
+
+    margin-bottom: 16px;
+
+}
